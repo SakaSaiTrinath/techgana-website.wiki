@@ -1,0 +1,1 @@
+![website-color-scheme](https://raw.githubusercontent.com/SakaSaiTrinath/techgana-website/master/public/references/website-color-scheme.jpg)
